@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berry Bon</title>
+<meta name="claude:search" content="Сайт Berry Bon в Кызылорде: меню сладостей в шоколаде, тортов и напитков, адреса и отзывы из 2ГИС. Минималистичная одностраничная страница кондитерской.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f8;--ink:#3a1a28;--muted:#8d6775;--berry:#d12a6a;--line:#f7d3e0;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,.logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;border:1px solid var(--berry);font-weight:600;font-size:14px}
+.btn.fill{background:var(--berry);color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:10px}
+.logo{font-size:26px;color:var(--berry)}
+.top a:last-child{font-size:14px;font-weight:600}
+nav{display:flex;gap:24px;overflow-x:auto;padding-bottom:12px;font-size:14px;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--berry)}
+</style>
+<header>
+<div class="wrap top"><a class="logo" href="#home">Berry Bon</a><a href="tel:+77005252098">Заказать</a></div>
+<nav class="wrap"><a href="#sweets">Сладости и подарки</a><a href="#bakery">Торты и выпечка</a><a href="#drinks">Напитки</a><a href="#places">Адреса</a><a href="#reviews">Отзывы</a></nav>
+<div class="garland" aria-hidden="true"></div>
+</header>
+<div class="ny snow" aria-hidden="true"></div>
+
+<style>
+.hero{text-align:center;padding:88px 20px 72px}
+.hero h1{font-size:clamp(44px,9vw,76px)}
+.hero h1 em{color:var(--berry);font-style:normal}
+.hero p{color:var(--muted);margin:18px auto 30px;max-width:440px}
+.hero .btn{margin:4px}
+</style>
+<section class="hero wrap" id="home">
+<div class="ny greet">🎄 С наступающим 2027 годом!</div>
+<h1>Сладкие моменты<br>в <em>Berry Bon</em></h1>
+<p>Клубника в шоколаде, торты на заказ и кофе с собой.</p>
+<a class="btn fill" href="#sweets">Смотреть меню</a>
+<a class="btn" href="https://2gis.kz/kyzylorda/search/Berrybon" target="_blank" rel="noopener">Найти в 2ГИС</a>
+</section>
+
+<style>
+.menu{padding-top:48px;padding-bottom:8px}
+.menu h2{font-size:36px;margin-bottom:20px;text-align:center}
+.menu ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:48px}
+.menu li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}
+</style>
+<section class="menu wrap" id="sweets">
+<h2>Сладости и подарки</h2>
+<ul><li>Клубника в шоколаде</li><li>Финики в шоколаде</li><li>Дубайский шоколад</li><li>Конфеты ручной работы</li><li>Подарочные композиции</li></ul>
+</section>
+<section class="menu wrap" id="bakery">
+<h2>Торты и выпечка</h2>
+<ul><li>Бенто-торты</li><li>Торты на заказ</li><li>Круассаны</li><li>Трайфлы</li><li>Макаронс</li><li>Вафли</li><li>Пончики</li></ul>
+</section>
+<section class="menu wrap" id="drinks">
+<h2>Напитки</h2>
+<ul><li>Кофе с собой</li><li>Айс-кофе</li><li>Матча</li><li>Чай</li><li>Смузи</li><li>Молочные коктейли</li><li>Лимонады</li><li>Горячий шоколад</li></ul>
+</section>
+
+<style>
+.places{padding-top:72px;text-align:center}
+.places h2{font-size:36px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 20px;display:flex;flex-direction:column;gap:8px}
+.card b{font-weight:600}
+.card span{color:var(--muted);font-size:14px}
+.card a{margin-top:auto;color:var(--berry);font-weight:600;font-size:14px}
+.phones{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+</style>
+<section class="places wrap" id="places">
+<h2>Где нас найти</h2>
+<div class="grid">
+<div class="card"><b>Кофейня</b><span>ул. Айтеке би, 27<br>Ежедневно 09:00 – 01:00</span><a href="https://2gis.kz/kyzylorda/search/Berrybon" target="_blank" rel="noopener">Открыть в 2ГИС</a></div>
+<div class="card"><b>Островок-кондитерская</b><span>ТРЦ «Aray City Mall», пр-т Н. Назарбаева, 13А, 2 этаж<br>Примерно 10:00 – 22:00</span><a href="https://2gis.kz/kyzylorda/search/Aray%20City%20Mall" target="_blank" rel="noopener">Открыть в 2ГИС</a></div>
+<div class="card"><b>Berrybon Bakery</b><span>ул. Коркыт Ата, 7<br>09:00 – 01:00</span><a href="https://2gis.kz/kyzylorda/search/Berrybon" target="_blank" rel="noopener">Открыть в 2ГИС</a></div>
+</div>
+<div class="phones"><a class="btn fill" href="tel:+77005252098">+7 700 525 20 98</a><a class="btn" href="tel:+77075252098">+7 707 525 20 98</a></div>
+</section>
+
+<style>
+.rev{margin-top:72px;margin-bottom:56px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:48px 24px;text-align:center}
+.rev h2{font-size:36px}
+.rev p{color:var(--muted);margin:12px 0 26px}
+.rev .btn{margin:4px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:0 0 28px;text-align:left}
+.q{border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.q div{color:#e8a317;letter-spacing:2px}
+.q figcaption{margin-top:auto;font-size:13px;color:var(--muted)}
+.q figcaption b{color:var(--ink);font-weight:600}
+footer{border-top:1px solid var(--line);text-align:center;padding:28px 20px;color:var(--muted);font-size:13px}
+</style>
+<div class="wrap">
+<section class="rev" id="reviews">
+<h2>Отзывы гостей</h2>
+<p>Читайте отзывы гостей в 2ГИС или оставьте свой.</p>
+<div class="qs"><figure class="q"><div aria-label="5 звёзд">★★★★★</div><blockquote>Клубнику в шоколаде берём только здесь😍😍 очень вкусно, цена соответствует качеству, отлично! И сотрудники очень вежливые🥰 большое спасибо!</blockquote><figcaption><b>Aidana Yessentay</b> · 30 октября 2026 · 2ГИС, перевод</figcaption></figure><figure class="q"><div aria-label="5 звёзд">★★★★★</div><blockquote>Просто замечательно! Место, где мы часто собираемся. Обслуживают очень вежливо. Сладости теперь заказываем только здесь! Всё на высшем уровне! 👍🏽</blockquote><figcaption><b>Бақберген Рахым</b> · 14 октября 2026 · 2ГИС, перевод</figcaption></figure><figure class="q"><div aria-label="5 звёзд">★★★★★</div><blockquote>очень уютная атмосфера, обязательно советую прийти 🫶</blockquote><figcaption><b>Amanbaeva Aqmarzhan</b> · 13 октября 2026 · 2ГИС, перевод</figcaption></figure></div>
+<a class="btn fill" href="https://2gis.kz/reviews/70000001062657215/review/305931036" target="_blank" rel="noopener">Все отзывы в 2ГИС</a>
+</section>
+</div>
+<footer>© Berry Bon · Кызылорда</footer>
+<style>
+@media (max-width:600px){
+html{scroll-padding-top:128px}
+.top a:last-child{background:var(--berry);color:#fff;border-radius:99px;padding:8px 16px}
+nav.wrap{gap:8px;scrollbar-width:none}
+nav a{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px}
+.hero{padding-top:44px;padding-bottom:24px}
+.hero .btn{display:block;margin:10px 0 0;padding:14px}
+.menu{padding-top:36px}
+.menu h2,.places h2,.rev h2{font-size:30px}
+.menu ul{grid-template-columns:1fr 1fr;gap:10px}
+.menu li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;font-size:14px;line-height:1.35;display:flex;align-items:center;justify-content:center;text-align:center}
+.places{padding-top:48px}
+.phones .btn{width:100%;padding:14px}
+.rev{margin-top:48px;margin-bottom:32px;padding:32px 14px}
+.rev .btn{display:block;padding:14px}
+}
+</style>
+<style>
+.ny{display:none}
+.newyear .ny{display:block}
+.garland{display:none;justify-content:space-between;overflow:hidden;height:14px;padding:0 8px}
+.newyear .garland{display:flex}
+.garland i{width:8px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);animation:blink 1.8s ease-in-out infinite;flex:none}
+.garland i:nth-child(2n){animation-delay:.6s}.garland i:nth-child(3n){animation-delay:1.2s}
+@keyframes blink{50%{opacity:.3;box-shadow:none}}
+.greet{text-align:center;color:var(--berry);font-weight:600;font-size:15px;margin-bottom:16px}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+.snow span{position:absolute;top:-30px;color:#f29ac0;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none!important}}
+</style>
+<script>
+(function(){
+  if(new Date()>=new Date(2027,0,15))return;
+  document.documentElement.classList.add('newyear');
+  var g=document.querySelector('.garland'),c=['#e8317a','#f5b32f','#35b58a','#5aa9e6'];
+  for(var i=0;i<22;i++){var b=document.createElement('i');b.style.setProperty('--c',c[i%4]);g.appendChild(b)}
+  var box=document.querySelector('.snow');
+  for(var j=0;j<28;j++){var f=document.createElement('span');f.textContent='❄';var d=7+Math.random()*8;
+    f.style.cssText='left:'+Math.random()*100+'%;font-size:'+(9+Math.random()*13)+'px;opacity:'+(.4+Math.random()*.5)+';animation-duration:'+d+'s;animation-delay:-'+Math.random()*d+'s';box.appendChild(f)}
+})();
+</script>
+</body>
+</html>
